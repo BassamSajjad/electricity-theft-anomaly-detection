@@ -1,0 +1,22 @@
+data:
+  path: data/data.csv
+  n_customers: 6000       # stratified sample of the 42,372; null = all
+  window: 28              # days per input sample (4 weeks)
+  min_observed: 0.5       # drop windows with more than half the days missing
+  val_size: 0.2
+  test_size: 0.2
+seed: 42
+experiment: electricity_theft_anomaly_detection
+tracking_uri: sqlite:///mlflow.db
+train:
+  model: dense            # dense | lstm
+  hidden_dim: 64
+  latent_dim: 8
+  dropout: 0.0
+  lr: 0.001
+  batch_size: 256
+  epochs: 15
+  patience: 4
+  optimizer: adam
+  score: mean             # window errors -> one customer score: mean | max | top3
+threshold_percentile: 95  # of NORMAL validation customers' scores

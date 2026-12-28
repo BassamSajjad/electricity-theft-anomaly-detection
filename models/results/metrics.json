@@ -1,0 +1,25 @@
+{
+  "best_run": "06_lstm",
+  "run_id": "d30f2202df384c9dbcaeaea5ab2955d2",
+  "params": {
+    "model": "lstm",
+    "hidden_dim": 64,
+    "latent_dim": 8,
+    "dropout": 0.0,
+    "lr": 0.003,
+    "batch_size": 256,
+    "epochs": 8,
+    "patience": 4,
+    "optimizer": "adam",
+    "score": "mean"
+  },
+  "threshold": 0.451274514198303,
+  "test_customers": 1199,
+  "test_roc_auc": 0.5900584481741649,
+  "test_pr_auc": 0.12413009020746546,
+  "test_precision": 0.16363636363636364,
+  "test_recall": 0.08823529411764706,
+  "test_f1": 0.11464968152866242,
+  "test_flagged_pct": 4.587155963302752,
+  "test_theft_rate_pct": 8.507089241034196
+}
